@@ -4,6 +4,7 @@ import { useSearchParams, Link } from 'react-router-dom';
 import ProductCard from '../../components/ProductCard/ProductCard';
 import { PRODUCT_CATEGORIES } from '../../data/products';
 import { useProducts } from '../../context/ProductsContext';
+import './Products.css';
 
 const SORT_OPTIONS = [
   { value: 'featured', label: 'Destacados' },
