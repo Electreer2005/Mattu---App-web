@@ -5,6 +5,7 @@ import { useCart } from '../../context/CartContext';
 import { useToast } from '../../context/ToastContext';
 import { customerApi } from '../../services/customerApi';
 import { formatPrice } from '../../utils/format';
+import './Cart.css';
 
 const Cart = () => {
   const { items, removeItem, updateQty, clearCart, totalItems, totalPrice } = useCart();
