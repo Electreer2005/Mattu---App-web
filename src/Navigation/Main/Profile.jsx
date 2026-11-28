@@ -3,6 +3,7 @@ import { Camera, Trash2, User, Users, Heart, Settings, LogOut, ShoppingBag } fro
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import { useToast } from '../../context/ToastContext';
+import './Profile.css';
 
 const Profile = () => {
     const { user, updateAvatar, removeAvatar, isLoading, logout } = useAuth();
