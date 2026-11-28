@@ -5,6 +5,7 @@ import { useServices } from '../../context/ServicesContext';
 import ServiceCard from '../../components/ServiceCard/ServiceCard';
 import { useToast } from '../../context/ToastContext';
 import { useCart } from '../../context/CartContext';
+import './ServiceDetail.css';
 
 const ServiceDetailPage = () => {
   const { slug } = useParams();
