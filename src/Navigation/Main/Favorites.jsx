@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useFavorites } from '../../context/FavoritesContext';
 import { useToast } from '../../context/ToastContext';
 import ProductCard from '../../components/ProductCard/ProductCard';
+import './Favorites.css';
 
 const Favorites = () => {
   const { favorites, count, clearFavorites } = useFavorites();
