@@ -21,7 +21,6 @@ import Settings from './Main/Settings';
 import Favorites from './Main/Favorites';
 import MyOrders from './Main/MyOrders';
 
-import './Main/Main.css';
 
 const MainNavigator = () => {
   const { isLoading } = useAuth();
