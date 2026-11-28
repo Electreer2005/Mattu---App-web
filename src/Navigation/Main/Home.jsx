@@ -12,6 +12,7 @@ import {FaInstagram} from 'react-icons/fa';
 import ServiceCard from '../../components/ServiceCard/ServiceCard';
 import { useServices } from '../../context/ServicesContext';
 import { customerApi } from '../../services/customerApi';
+import './Home.css';
 
 /* ---------- Datos ---------- */
 const SLIDES = [
