@@ -21,6 +21,7 @@ import { useCart } from '../../context/CartContext';
 import { useFavorites } from '../../context/FavoritesContext';
 import { useToast } from '../../context/ToastContext';
 import { formatPrice } from '../../utils/format';
+import './ProductDetail.css';
 
 const ProductDetail = () => {
   const { id } = useParams();
