@@ -1,0 +1,184 @@
+/* ============================================================
+   EDIT PROFILE
+============================================================= */
+
+.EditProfile-page {
+  width: 100%;
+  max-width: 780px;
+  margin-inline: auto;
+  padding: var(--space-7) var(--space-5) var(--space-9);
+  font-family: var(--font-body);
+  color: var(--text);
+}
+
+.EditProfile-header { margin-bottom: var(--space-6); }
+
+.EditProfile-header h1 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-tight);
+  color: var(--text);
+}
+
+.EditProfile-header p {
+  margin: 0;
+  font-size: var(--fs-lg);
+  color: var(--text-muted);
+}
+
+/* ---------- Secciones ---------- */
+.EditProfile-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.EditProfile-section {
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.EditProfile-section-title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
+  color: var(--text);
+}
+
+.EditProfile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+/* ---------- Avatar ---------- */
+.EditProfile-avatar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.EditProfile-avatar-circle {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-full);
+  background: var(--brand-soft);
+  color: var(--text-brand);
+  font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  box-shadow:
+    0 0 0 3px var(--surface),
+    0 0 0 5px var(--brand),
+    var(--shadow-md);
+}
+
+.EditProfile-avatar-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.EditProfile-avatar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* ---------- Campos (reutilizables) ---------- */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.form-field label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.form-field input,
+.form-field textarea {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  color: var(--text);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    background var(--dur-fast) var(--ease-out);
+  resize: vertical;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.form-field input:hover,
+.form-field textarea:hover {
+  border-color: var(--border-strong);
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--border-brand);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+
+.form-field--error input,
+.form-field--error textarea {
+  border-color: var(--danger);
+}
+
+.form-field__error {
+  font-size: var(--fs-xs);
+  color: var(--danger);
+}
+
+/* ---------- Acciones ---------- */
+.EditProfile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .EditProfile-page {
+    padding: var(--space-6) var(--space-4) var(--space-8);
+  }
+
+  .EditProfile-section { padding: var(--space-5); }
+  .EditProfile-grid { grid-template-columns: 1fr; }
+
+  .EditProfile-avatar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .EditProfile-actions { flex-direction: column-reverse; }
+  .EditProfile-actions > * { width: 100%; }
+}

@@ -1,0 +1,192 @@
+/* ============================================================
+   SETTINGS
+============================================================= */
+
+.Settings-page {
+  width: 100%;
+  max-width: 780px;
+  margin-inline: auto;
+  padding: var(--space-7) var(--space-5) var(--space-9);
+  font-family: var(--font-body);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.Settings-header { margin-bottom: var(--space-2); }
+
+.Settings-header h1 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-title);
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-tight);
+  color: var(--text);
+}
+
+.Settings-header p {
+  margin: 0;
+  font-size: var(--fs-lg);
+  color: var(--text-muted);
+}
+
+/* ---------- Grupo ---------- */
+.Settings-group {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2) var(--space-5);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.Settings-group-title {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ---------- Fila ---------- */
+.Settings-row,
+.Settings-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--border-soft);
+}
+
+.Settings-row:first-of-type,
+.Settings-link:first-of-type { border-top: 0; }
+
+.Settings-row-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.Settings-row-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--brand-soft);
+  color: var(--text-brand);
+}
+
+.Settings-row-label {
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.Settings-row-hint {
+  margin: 2px 0 0;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  line-height: var(--lh-snug);
+}
+
+/* ---------- Botones-fila (links) ---------- */
+.Settings-link {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--border-soft);
+  padding: var(--space-4) 0;
+  color: var(--text);
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  transition: background var(--dur-fast) var(--ease-out),
+              padding-inline var(--dur-fast) var(--ease-out);
+  font-family: inherit;
+}
+
+.Settings-link:hover {
+  background: var(--bg-subtle);
+  padding-inline: var(--space-3);
+}
+
+.Settings-link:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.Settings-link--danger .Settings-row-icon {
+  background: rgba(179, 38, 30, 0.12);
+  color: var(--danger);
+}
+
+.Settings-link--danger .Settings-row-label {
+  color: var(--danger);
+}
+
+/* ---------- Toggle switch ---------- */
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle__slider {
+  position: absolute;
+  inset: 0;
+  background: var(--border-strong);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background var(--dur-base) var(--ease-out);
+}
+
+.toggle__slider::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: var(--white);
+  border-radius: 50%;
+  transition: transform var(--dur-base) var(--ease-out);
+  box-shadow: var(--shadow-sm);
+}
+
+.toggle input:checked + .toggle__slider {
+  background: var(--brand);
+}
+
+.toggle input:checked + .toggle__slider::before {
+  transform: translateX(20px);
+}
+
+.toggle input:focus-visible + .toggle__slider {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .Settings-page {
+    padding: var(--space-6) var(--space-4) var(--space-8);
+  }
+
+  .Settings-group { padding: var(--space-2) var(--space-4); }
+  .Settings-row-hint { font-size: var(--fs-xs); }
+}
