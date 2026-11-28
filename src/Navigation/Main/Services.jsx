@@ -2,6 +2,7 @@ import { useState } from 'react';
 import ServiceCard from '../../components/ServiceCard/ServiceCard';
 import { CATEGORIES } from '../../data/services'; // Ya no importamos SERVICES
 import { useServices } from '../../context/ServicesContext';
+import './Services.css';
 
 const Services = () => {
   const [activeCategory, setActiveCategory] = useState('Todos');
