@@ -294,7 +294,6 @@
    STORY
 ============================================================= */
 .home-story {
-  background: var(--white);
   padding-block: var(--space-7);
   margin-block: var(--space-7);
 }
