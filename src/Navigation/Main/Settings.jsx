@@ -61,7 +61,7 @@ const Settings = () => {
     <div className="Settings-page">
       <header className="Settings-header">
         <h1>Configuración</h1>
-        <p>Personalizá tu experiencia en MATU.</p>
+        <p>Personalizá tu experiencia en MATTULIFE.</p>
       </header>
 
       {/* ---------- Apariencia ---------- */}
