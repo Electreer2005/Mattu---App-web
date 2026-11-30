@@ -154,7 +154,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --bg: #171a0f;
-  --bg-subtle: #202619;
+  --bg-subtle: #000;
   --bg-inverse: #eef5db;
   --surface: #202619;
   --surface-muted: #293222;
